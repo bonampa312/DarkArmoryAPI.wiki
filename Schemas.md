@@ -1,7 +1,8 @@
 # Welcome to the DarkArmoryAPI wiki!
 
 Dark Souls 3 Weapons JSON schema:
-`{
+```javascript
+{
   "_id": <ObjectId>,
   "name": <string>,
   "weapon_type": <string>,
@@ -47,4 +48,5 @@ Dark Souls 3 Weapons JSON schema:
     "lightning": <string>,
     "fire": <string>
   }
-}`
+}
+```
