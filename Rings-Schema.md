@@ -4,7 +4,7 @@
   "_id": <ObjectId>,
   "name": <string>,
   "image_url": <string>,
-  "locations": <string>,
+  "location": <string>,
   "weight": <string>,
   "description": <string>,
   "effect": <string>,
