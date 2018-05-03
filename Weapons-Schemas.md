@@ -1,5 +1,3 @@
-# Welcome to the DarkArmoryAPI wiki!
-
 ### Dark Souls 1 Weapons JSON schema:
 ```javascript
 {
