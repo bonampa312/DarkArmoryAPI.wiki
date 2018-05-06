@@ -3,7 +3,6 @@
 
 
     GET: finds all weapons
-
     POST: creates a new weapon
  
 *    Dark Souls 1: "/ds1/weapons"
@@ -12,9 +11,7 @@
 
 
     GET(by ID): finds a weapon by id    
-
     PUT: update a weapon by id
-
     DELETE: deletes a weapon by id
 
 *    Dark Souls 1: "/ds1/weapons/:id"
