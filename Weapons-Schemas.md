@@ -15,7 +15,7 @@
 
     PUT: update a weapon by id
 
->    DELETE: deletes a weapon by id
+    DELETE: deletes a weapon by id
 
 *    Dark Souls 1: "/ds1/weapons/:id"
 *    Dark Souls 2: "/ds2/weapons/:id"
