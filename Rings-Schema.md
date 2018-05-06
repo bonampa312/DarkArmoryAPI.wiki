@@ -9,7 +9,6 @@
 *   Dark Souls 2: "/ds2/rings"
 *   Dark Souls 3: "/ds3/rings"
 
-
     GET(by ID): finds a ring by id
     PUT: update a ring by id
     DELETE: deletes a ring by id
