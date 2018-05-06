@@ -1,3 +1,24 @@
+#            WEAPONS
+##    URL: [https://darkarmory-api.herokuapp.com](https://darkarmory-api.herokuapp.com/)
+
+
+>    GET: finds all weapons
+>    POST: creates a new weapon
+ 
+>    Dark Souls 1: "/ds1/weapons"
+>    Dark Souls 2: "/ds2/weapons"
+>    Dark Souls 3: "/ds3/weapons"
+
+
+>    GET(by ID): finds a weapon by id    
+>    PUT: update a weapon by id
+>    DELETE: deletes a weapon by id
+
+>    Dark Souls 1: "/ds1/weapons/:id"
+>    Dark Souls 2: "/ds2/weapons/:id"
+>    Dark Souls 3: "/ds3/weapons/:id"
+
+
 ### Dark Souls 1 Weapons JSON schema:
 ```javascript
 {
