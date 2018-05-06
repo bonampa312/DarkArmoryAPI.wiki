@@ -1,4 +1,4 @@
-#            WEAPONS
+#        WEAPONS
 ##    URL: [https://darkarmory-api.herokuapp.com](https://darkarmory-api.herokuapp.com/)
 
 
