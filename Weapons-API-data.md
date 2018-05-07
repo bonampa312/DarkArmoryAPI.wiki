@@ -34,6 +34,7 @@
   "range": <string>(Optional for bows and crossbows),
   "critical": <string>,
   "base_damage": {
+    "magical_adjust": <string>(Optional for flames, catalysts and talismans),
     "physical": <string>,
     "magic": <string>,
     "lightning": <string>,
@@ -76,6 +77,7 @@
   "critical": <string>,
   "effect": <string>,
   "base_damage": {
+    "magical_adjust": <string>(Optional for flames, catalysts and talismans),
     "physical": <string>,
     "magic": <string>,
     "dark": <string>,
@@ -123,6 +125,7 @@
     "description": <string>
   }
   "base_damage": {
+    "magical_adjust": <string>(Optional for flames, catalysts and talismans),
     "physical": <string>,
     "magic": <string>,
     "dark": <string>,
