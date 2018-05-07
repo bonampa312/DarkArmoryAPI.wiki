@@ -31,6 +31,7 @@
   "locations": <string>,
   "stability": <string>,
   "attack_type": <string>,
+  "range": <string>(Optional for bows and crossbows),
   "critical": <string>,
   "base_damage": {
     "physical": <string>,
@@ -71,6 +72,7 @@
   "locations": <string>,
   "stability": <string>,
   "attack_type": <string>,
+  "range": <string>(Optional for bows and crossbows),
   "critical": <string>,
   "effect": <string>,
   "base_damage": {
@@ -114,6 +116,7 @@
   "locations": <string>,
   "stability": <string>,
   "attack_type": <string>,
+  "range": <string>(Optional for bows and crossbows),
   "critical": <string>,
   "skill": {
     "name": <string>,
