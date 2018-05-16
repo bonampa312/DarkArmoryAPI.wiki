@@ -38,13 +38,13 @@
     "magic": <string>,
     "lightning": <string>,
     "fire": <string>,
-    "dark": <string> (Optional for dark souls 2 and dark souls 3)
+    "dark": <string> (Only in dark souls 2 and dark souls 3)
   },
   "resistances": {
     "bleed": <string>,
     "poison": <string>,
     "curse": <string>,
-    "frost": <string> (Optional for dark souls 3)
+    "frost": <string> (Only in dark souls 3)
   }
 }
 ```
