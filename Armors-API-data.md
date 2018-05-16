@@ -10,9 +10,9 @@
 *    Dark Souls 3: "/ds3/armors"
 
 
-    GET(by ID): finds a armor by id    
-    PUT: update a armor by id
-    DELETE: deletes a armor by id
+    GET(by ID): finds an armor by id    
+    PUT: update an armor by id
+    DELETE: deletes an armor by id
 
 *    Dark Souls 1: "/ds1/armors/:id"
 *    Dark Souls 2: "/ds2/armors/:id"
