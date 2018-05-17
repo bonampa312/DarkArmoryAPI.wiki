@@ -19,7 +19,7 @@
 *    Dark Souls 3: "/ds3/weapons/:id"
 
 
-### Dark Souls 3 Weapons JSON schema:
+### All Dark Souls Weapons JSON schema:
 ```javascript
 {
   "_id": <ObjectId>,
