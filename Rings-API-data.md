@@ -27,7 +27,6 @@
   "locations": [<string>],
   "weight": <float>,
   "description": <string>,
-  "effects": [<string>],
-  "game": <string>
+  "effects": [<string>]
 }
 ```
