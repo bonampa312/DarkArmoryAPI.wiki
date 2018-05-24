@@ -30,9 +30,9 @@
   "description": <string>,
   "locations": [<string>],
   "image_url": <string>,
-  "slots": <string>,
-  "uses": <string>, (Only in DS1 and DS2)
-  "focus_points": <string>, (Only in DS3)
+  "slots": <integer>,
+  "uses": <integer>, (Only in DS1 and DS2)
+  "focus_points": <integer>, (Only in DS3)
   "requeriments": {
     "strength": <integer>,
     "dexterity": <integer>,
