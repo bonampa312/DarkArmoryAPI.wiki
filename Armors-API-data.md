@@ -23,28 +23,30 @@
 ```javascript
 {
   "_id": <ObjectId>,
-  "name": <string>,
-  "weight": <string>,
+    "name": <string>,
+  "weight": <double>,
   "description": <string>,
   "image_url": <string>,
   "locations": [<string>],
-  "poise": <string>,
-  "effect": <string>,
+  "poise": <double>,
+  "effects": [<string>],
   "defenses": {
-    "physical": <string>,
-    "strike": <string>,
-    "thrust": <string>,
-    "thrust": <string>,
-    "magic": <string>,
-    "lightning": <string>,
-    "fire": <string>,
-    "dark": <string> (Only in dark souls 2 and dark souls 3)
+    "physical": <double>,
+    "magic": <double>,
+    "lightning": <double>,
+    "fire": <double>,
+    "dark": <double> (Only in dark souls 2 and dark souls 3)
+  },
+  "physical_defenses": {
+    "strike": <double>,
+    "thrust": <double>,
+    "thrust": <double>,
   },
   "resistances": {
-    "bleed": <string>,
-    "poison": <string>,
-    "curse": <string>,
-    "frost": <string> (Only in dark souls 3)
+    "bleed": <double>,
+    "poison": <double>,
+    "curse": <double>,
+    "frost": <double> (Only in dark souls 3)
   }
 }
 ```
