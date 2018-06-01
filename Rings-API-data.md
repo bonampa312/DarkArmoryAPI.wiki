@@ -25,7 +25,7 @@
   "name": <string>,
   "image_url": <string>,
   "locations": [<string>],
-  "weight": <float>,
+  "weight": <double>,
   "description": <string>,
   "effects": [<string>]
 }
