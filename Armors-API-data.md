@@ -25,7 +25,7 @@
   "_id": <ObjectId>,
     "name": <string>,
   "weight": <float>,
-  "type": <integer>,
+  "type": <integer>, **
   "description": <string>,
   "image_url": <string>,
   "locations": [<string>],
@@ -58,3 +58,9 @@
   },
 }
 ```
+
+** ArmorType:
+1. Head
+2. Chest
+3. Legs
+4. Hands
