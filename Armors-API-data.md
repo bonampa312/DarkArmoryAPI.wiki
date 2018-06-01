@@ -49,6 +49,12 @@
     "curse": <float>,
     "petrification": <float>, (Only in dark souls 2)
     "frost": <float> (Only in dark souls 3)
-  }
+  },
+  "requirements": {
+    "strength": <integer>,
+    "dexterity": <integer>,
+    "intelligence": <integer>,
+    "faith": <integer>
+  },
 }
 ```
