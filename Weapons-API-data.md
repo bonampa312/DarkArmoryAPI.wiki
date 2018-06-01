@@ -29,7 +29,7 @@
   "description": <string>,
   "image_url": <string>,
   "locations": [<string>],
-  "stability": <integer>,
+  "stability": <float>,
   "attack_type": <string>,
   "range": <integer>(Optional for bows and crossbows),
   "critical": <integer>,
@@ -38,17 +38,17 @@
     "description": <string>
   }, (Only in DS3)
   "base_damage": {
-    "magical_adjust": <integer>(Optional for flames, catalysts and talismans),
-    "physical": <integer>,
-    "magic": <integer>,
-    "dark": <integer>, (Only in DS2 and DS3)
-    "lightning": <integer>,
-    "fire": <integer>
+    "magical_adjust": <float>(Optional for flames, catalysts and talismans),
+    "physical": <float>,
+    "magic": <float>,
+    "dark": <float>, (Only in DS2 and DS3)
+    "lightning": <float>,
+    "fire": <float>
   },
   "aditional_damage": {
-    "bleed": <integer>,
-    "poison": <integer>,
-    "frost": <integer>
+    "bleed": <float>,
+    "poison": <float>,
+    "frost": <float>
   }, (Only in DS3)
   "requeriments": {
     "strength": <integer>,
@@ -63,11 +63,11 @@
     "faith": <string>
   }
   "defenses": {
-    "physical": <integer>,
-    "magic": <integer>,
-    "dark": <integer>, (Only in DS2 and DS3)
-    "lightning": <integer>,
-    "fire": <integer>
+    "physical": <float>,
+    "magic": <float>,
+    "dark": <float>, (Only in DS2 and DS3)
+    "lightning": <float>,
+    "fire": <float>
   }
 }
 ```
