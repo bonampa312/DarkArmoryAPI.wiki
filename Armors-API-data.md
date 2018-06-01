@@ -47,6 +47,7 @@
     "bleed": <float>,
     "poison": <float>,
     "curse": <float>,
+    "petrification": <float>,
     "frost": <float> (Only in dark souls 3)
   }
 }
