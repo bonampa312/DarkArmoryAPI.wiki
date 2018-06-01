@@ -25,11 +25,12 @@
   "_id": <ObjectId>,
     "name": <string>,
   "weight": <float>,
+  "type": <integer>,
   "description": <string>,
   "image_url": <string>,
   "locations": [<string>],
   "poise": <float>,
-  "effects": [<string>],
+  "effects": [<string>], (Optional)
   "defenses": {
     "physical": <float>,
     "magic": <float>,
